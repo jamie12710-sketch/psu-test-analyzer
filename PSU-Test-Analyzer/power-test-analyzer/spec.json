@@ -1,0 +1,13 @@
+{
+  "dut": "12V 1200W Server PSU (simulated)",
+  "vout_nominal": 12.0,
+  "vout_tolerance_pct": 5.0,
+  "ripple_max_mvpp": 120,
+  "load_regulation_max_pct": 1.0,
+  "efficiency_min_pct": {
+    "20": 90.0,
+    "50": 94.0,
+    "100": 91.0
+  },
+  "rated_current_a": 100.0
+}

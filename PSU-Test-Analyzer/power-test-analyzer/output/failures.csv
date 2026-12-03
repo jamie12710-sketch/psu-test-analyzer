@@ -1,0 +1,6 @@
+serial,vin_v,load_pct,item,measured,limit
+SN001,230,20,Efficiency,88.18 %,≥ 90.0 %
+SN001,230,60,Ripple,NO DATA,需重測
+SN002,115,90,Vout,11.310 V,12.0V ±5.0%
+SN002,230,50,Efficiency,NO DATA,需重測
+SN003,230,100,Ripple,148.6 mVpp,≤ 120 mVpp
